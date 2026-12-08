@@ -15,8 +15,14 @@ TUGAS 1 :
 <img width="1600" height="743" alt="WhatsApp Image 2026-12-08 at 8 53 39 PM (1)" src="https://github.com/user-attachments/assets/7ba15080-081f-42e7-9b51-67c4dfde11d0" />
 TUGAS 2 :
 
-- Buat file testp.sh 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-08 at 9 06 11 PM" src="https://github.com/user-attachments/assets/998bf0b6-0baa-4c61-a03e-fdcc9d82162e" />
-
 - Buat file confirm.sh 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-08 at 9 10 13 PM" src="https://github.com/user-attachments/assets/dfb1c676-09a0-40e3-80e8-64135c923448" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-08 at 9 49 49 PM" src="https://github.com/user-attachments/assets/76fe41c3-195f-4282-a42f-aa18a917c5ae" />
+
+
+- Buat file testp.sh
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-08 at 9 06 11 PM" src="https://github.com/user-attachments/assets/a2888196-b239-4c3c-8bff-2b3cff28eb46" />
+
+- Simpan dan jalankan program
+<img width="1600" height="617" alt="WhatsApp Image 2026-12-08 at 9 54 43 PM" src="https://github.com/user-attachments/assets/8a62fc8e-b9b0-44c2-a411-1373e64429ba" />
+
+
